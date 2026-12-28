@@ -424,6 +424,14 @@ Odsek 3 vylučuje pôsobnosť zákona na **zbierkové predmety a zbierky** evido
 
 Odsek 4 určuje, že na konanie sa vzťahuje **správny poriadok** (poznámka [40]), ak odsek 5 neustanovuje inak; pri viac ako desiatich účastníkoch možno doručovať verejnou vyhláškou. Odsek 5 vylučuje správny poriadok pri **záväzných stanoviskách a stanoviskách** (§ 29 ods. 4, § 30, § 32). Ich vydanie preto nie je samostatne napadnuteľné odvolaním; preskúmava ich pamiatkový úrad (§ 10 ods. 2 písm. f/) a ich obsah sa môže preskúmať aj v rámci konania, pre ktoré boli vydané.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/4/2016](https://obcan.justice.sk/content/public/item/393bc17c-566b-4a79-bbe6-12f926fc7e22) — 30. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-4-2016.md)
+  > „Žalovaný nemôže svoju právomoc a zároveň aj zákonnú povinnosť (rozhodnúť o úhrade nákladov) svojvoľne preniesť na pamiatkový úrad. Ustanovenie § 44 ods. 2 zákona č. 49/2002 Z. z. nadväzuje na ust. § 28 ods. 1 písm. c/ zákona č. 49/2002 Z. z., ktoré sa na žalobcu a na skutkové okolnosti daného prípadu nevzťahuje.“
+  >
+  > „Uvedené prichádza do úvahy napríklad vtedy, ak vlastníkovi kultúrnej pamiatky vzniknú obmedzenia a povinnosti v súvislosti so zabezpečením kultúrnej pamiatky, teda nejedná sa o náhradu nákladov spojených so stavbou stavebníkovi pri zrušení alebo zmene stavebného povolenia.“
+  *Poznámka:* Vec sa týkala úhrady nákladov stavebníka pri zrušení stavebného povolenia podľa zákona č. 50/1976 Zb.; § 44 ods. 2 v aktuálnom znení odkazuje aj na § 39 ods. 3 a § 40 ods. 10.
+
 ### § 44a
 
 **Znenie predpisu:**

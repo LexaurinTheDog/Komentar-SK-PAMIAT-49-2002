@@ -18,6 +18,12 @@
 
 Odsek 2 dopĺňa inštitucionálnu a sankčnú stránku: zákon upravuje organizáciu a pôsobnosť orgánov štátnej správy a územnej samosprávy (§ 3 až § 14), práva a povinnosti vlastníkov a ďalších osôb (najmä § 27 až § 41) a ukladanie pokút (§ 42 až § 43a). Dôležitá je záverečná časť vety: zachovanie pamiatkového fondu je **verejným záujmom**, s odkazom na čl. 44 ods. 2 a 3 Ústavy (poznámka [2]). Táto kvalifikácia je kľúčová pre obmedzenia vlastníckeho práva, ktoré zákon zavádza (predkupné právo štátu v § 23, zákaz premiestnenia v § 24, povinnosti v § 28, povoľovací režim v § 32), a pre vyvažovanie súkromných a verejných záujmov pri rozhodovaní krajských pamiatkových úradov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžk/33/2018](https://www.nsud.sk/data/att/df6/523896.cd7f41.pdf) — 11. 6. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžk-33-2018.md)
+  > „Podľa názoru kasačného súdu ochranu pamiatkového fondu v zmysle ust. § 126 stavebného zákona je potrebné považovať za verejný záujem. V tomto smere sa v plnom rozsahu stotožnil s právnou argumentáciou žalovaného, ako aj prvostupňového správneho orgánu, že za verejný záujem okrem iného je potrebné vždy považovať záujem, ktorý je upravený a chránený osobitnými predpismi, pričom zákonodarca subsumoval ochranu pamiatkového fondu pod pojem verejného záujmu v ust. § 1 ods. 2 zákona č. 49/2002 Z.z., v zmysle ktorého tento zákon ďalej upravuje organizáciu a pôsobnosť orgánov štátnej správy a orgánov územnej samosprávy, ako aj práva a povinnosti vlastníkov a iných právnických osôb a fyzických osôb na úseku ochrany pamiatkového fondu, ktorý je významnou súčasťou kultúrneho dedičstva a ktorého zachovanie je verejným záujmom.“
+  *Poznámka:* Odkaz na § 126 sa týka zákona č. 50/1976 Zb. (stavebný zákon), ktorý bol od 1. 4. 2025 nahradený zákonom č. 25/2025 Z. z.
+
 ### § 2 — Základné pojmy
 
 **Znenie predpisu:**
@@ -59,6 +65,11 @@ Príklad: Pri výkopových prácach sa nájde prilba z roku 1944. Hoci je mladš
 > c) krajské pamiatkové úrady.
 
 Ustanovenie taxatívne vymenúva orgány štátnej správy na ochranu pamiatkového fondu: Ministerstvo kultúry Slovenskej republiky, Pamiatkový úrad Slovenskej republiky a krajské pamiatkové úrady. Súčasne zavádza legislatívne skratky „ministerstvo“ a „pamiatkový úrad“, ktoré sa používajú v celom zákone. Systém je trojstupňový: ministerstvo je ústredným orgánom s koncepčnou, riadiacou a kontrolnou funkciou (§ 4, § 5), pamiatkový úrad je špecializovaným orgánom s celoslovenskou pôsobnosťou a odvolacím orgánom (§ 9, § 10) a krajské pamiatkové úrady sú vecne príslušnými prvostupňovými orgánmi (§ 11). Orgány územnej samosprávy (samosprávny kraj v § 13, obec v § 14) medzi orgány štátnej správy nepatria; ich úlohou je utvárať podmienky ochrany a spolupracovať. Taxatívnosť výpočtu znamená, že iný orgán (napríklad stavebný úrad) nemôže o veciach ochrany pamiatkového fondu rozhodovať samostatne; pamiatkové záujmy sa do jeho konaní premietajú prostredníctvom záväzných stanovísk a postavenia dotknutého orgánu (§ 30 ods. 4, § 32 ods. 12).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžfk/62/2017](https://obcan.justice.sk/content/public/item/6706d58e-4d2f-4016-9128-a9254e23c133) — 12. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžfk-62-2017.md)
+  > „Kasačný súd k tejto námietke žalobcu uvádza, že z ustanovení zákona č. 49/2002 Z.z. nevyplýva žiadnemu z orgánov štátnej správy na ochranu pamiatkového fondu kompetencia určiť, či pozemok je alebo nie je stavebným pozemkom v zmysle stavebného zákona. Správny súd v tejto súvislosti správne poznamenal, že v prejednávanej veci nešlo o stavebné konanie, v rámci ktorého je orgán štátnej správy na ochranu pamiatkového fondu kompetentný podávať stanovisko k podmienkam zástavby v rámci pamiatkového územia.“
 
 ### § 4 — Ministerstvo
 
@@ -338,6 +349,11 @@ Odsek 2 obsahuje katalóg úloh. Písmeno a) zveruje krajskému úradu **štátn
 
 Písmená e) a f) sa týkajú krízových období — spolupráca pri osobitnej ochrane a dočasná odborná úschova hnuteľných pamiatok, a to aj v situácii podľa § 31 ods. 4. Písmeno g) upravuje metodickú pomoc obci pri evidencii pamätihodností (§ 14 ods. 4), písmeno h) všeobecnú dohľadovú a nápravnú právomoc a písmeno i) ukladanie pokút podľa § 42 a § 43.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/8/2017](https://obcan.justice.sk/content/public/item/b891dbcd-30b3-4148-b3a7-71b6e91c1157) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-8-2017.md)
+  > „Zo zákona č. 49/2002 Z. z. vyplýva, že krajský pamiatkový úrad je oprávnený vydávať individuálne správne akty, pričom sám posudzuje rozsah a závažnosť ich dopadu (aj estetického) na samotnú národnú kultúrnu pamiatku a pamiatkové územie.“
+
 ### § 12 — Štátny pamiatkový dohľad
 
 **Znenie predpisu:**
@@ -419,3 +435,8 @@ Odsek 4 zavádza fakultatívnu **evidenciu pamätihodností obce**. Je to nástr
 Príklad: Obec zaradí do evidencie pamätihodností drevenú zvonicu, ktorá nie je kultúrnou pamiatkou. Vlastník zvonice nemá povinnosti podľa § 28, stavebný úrad však o pamätihodnosti vie a môže na ňu upozorniť pri posudzovaní stavebných zámerov v okolí.
 
 Mimo § 14 sa obec na ochrane podieľa aj ako účastník konania o vyhlásení nehnuteľnej kultúrnej pamiatky (§ 15 ods. 3) a ako subjekt, ktorého stanovisko, vyjadrenie alebo prerokovanie zákon vyžaduje (§ 18 ods. 2, § 20 ods. 3, § 24 ods. 1 a 3).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Svzn/2/2013](https://obcan.justice.sk/content/public/item/aaa85167-ec38-40d1-abe5-89837b8b5ccd) — 18. 6. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Svzn-2-2013.md)
+  > „Z uvedenej právnej úpravy vyplýva vôľa zákonodarcu zveriť konanie a rozhodovanie vo veciach umiestnenia reklamy, reklamných, informačných, propagačných alebo technických zariadení, ktoré nie sú stavbou, na nehnuteľnej kultúrnej pamiatke alebo v pamiatkovom území do pôsobnosti orgánu štátnej správy a do pôsobnosti obce zveruje len spolupôsobenie pri zabezpečovaní úprav uličného interiéru a uličného parteru, drobnej architektúry, historickej zelene, verejného osvetlenia a reklamných zariadení tak, aby boli v súlade so zámermi na zachovanie a uplatnenie hodnôt pamiatkového územia. Zákaz umiestňovania reklám a reklamných a iných zariadení na nehnuteľnej kultúrnej pamiatke alebo v pamiatkovom území tak ako to vyplýva z § 4 a § 5 VZN nie je možné považovať za spolupôsobenie v zmysle § 14 ods.2 písm. c/ zákona č. 49/2002 Z. z..“

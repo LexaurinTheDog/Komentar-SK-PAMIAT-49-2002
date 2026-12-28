@@ -40,7 +40,7 @@ Odkazy v hranatých zátvorkách (napr. [16], [29a]) sú poznámky pod čiarou z
 
 ## Metóda
 
-Doslovné znenie je citované presne podľa zdroja bez skracovania a elíps; jeho zhoda so zdrojom je overená automaticky. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon.
+Doslovné znenie je citované presne podľa zdroja bez skracovania a elíps; jeho zhoda so zdrojom je overená automaticky. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon.
 
 ## Licencia
 

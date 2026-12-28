@@ -40,6 +40,11 @@ Odsek 5 upravuje doručenie rozhodnutia vlastníkovi, krajskému pamiatkovému �
 
 Príklad: Pamiatkový úrad začne konanie o vyhlásení secesnej vily. Vlastník, ktorý plánoval jej predaj, musí zamýšľaný prevod oznámiť pamiatkovému úradu a do skončenia konania nesmie dopustiť jej poškodenie, hoci vila ešte nie je kultúrnou pamiatkou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/6/2025](https://obcan.justice.sk/content/public/item/cb1a7b53-847e-4690-94a1-5eb8fa3c76d9) — 30. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-6-2025.md)
+  > „Ďalej je potrebné dodať, že tento názor podporuje, ako bolo vyššie uvedené, aj koncepcia úpravy účastníkov konania o vyhlásenie kultúrnej pamiatky v § 15 ods. 3 zákona č. 49/2002 Z.z. Okruh účastníkov tohto konania je v predmetnom ustanovení upravený taxatívnym výpočtom. V konečnom dôsledku, v danom prípade nejde o vymedzenie len niektorých účastníkov konania o vyhlásenie kultúrnej pamiatky, ale ide o jeho presný výpočet. Preto aj subsidiárna aplikácia Správneho poriadku sa nejaví byť žiadúcou v prípade úplnej úpravy určitej otázky v osobitnom právnom predpise, naopak, jej opodstatnenie by prichádzalo do úvahy v prípade právnej úpravy neúplnej, ktorá by si vyžadovala doplnenie.“
+
 ### § 16 — Vyhlasovanie pamiatkovej rezervácie
 
 **Znenie predpisu:**
@@ -290,6 +295,13 @@ Odsek 2 zavádza zo zákona chránené **bezprostredné okolie** nehnuteľnej ku
 
 Príklad: Vlastník susedného pozemku chce vo vzdialenosti šiestich metrov od múru kaštieľa vyhĺbiť stavebnú jamu. Keďže by mohla narušiť statiku pamiatky, ide o činnosť v bezprostrednom okolí, ktorú možno vykonať len vtedy, ak sa preukáže, že pamiatkové hodnoty neohrozí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžfk/62/2017](https://obcan.justice.sk/content/public/item/6706d58e-4d2f-4016-9128-a9254e23c133) — 12. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžfk-62-2017.md)
+  > „K námietke žalobcu, že v prípade uvedených pozemkov nemôže ísť o stavebné pozemky nakoľko tieto sú súčasťou národnej kultúrnej pamiatky, z ktorého dôvodu je ich zástavba vylúčená, odvolávajúc sa na § 27 ods. 2 zákona č. 49/2002 Z.z., kasačný súd poukazuje na to, že zákon č. 49/2002 Z.z. v § 27 ods. 2 nevylučuje úplne vykonávať stavebnú činnosť alebo inú činnosť v bezprostrednom okolí nehnuteľnej kultúrnej pamiatky. Citované zákonné ustanovenie zakazuje iba takú stavebnú alebo inú činnosť v bezprostrednom okolí nehnuteľnej kultúrnej pamiatky, ktorá by mohla ohroziť pamiatkové hodnoty kultúrnej pamiatky.“
+- *NS SR* [7Sžk/8/2017](https://obcan.justice.sk/content/public/item/b891dbcd-30b3-4148-b3a7-71b6e91c1157) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-8-2017.md)
+  > „Z § 31 ods. 1 zákona č. 49/2002 Z. z. vyplýva, že ak krajský pamiatkový úrad zistí, že vlastník nezabezpečuje základnú ochranu kultúrnej pamiatky podľa § 27 alebo nehnuteľnosti v pamiatkovom území podľa § 29, začne konanie o to, aby vlastník v určenej lehote a za určených podmienok zabezpečil na vlastné náklady nápravu, a to najmä uvedením veci do stavu, ktorý neohrozuje zachovanie jej pamiatkových hodnôt. Z uvedeného jednoznačne vyplýva povinnosť vlastníka zabezpečovať základnú ochranu kultúrnej pamiatky podľa § 27 zákona č. 49/2002 Z. z., resp. povinnosť zabezpečovať základnú ochranu nehnuteľnosti v pamiatkovom území podľa § 29 zákona č. 49/2002 Z. z. V opačnom prípade krajský pamiatkový úrad je povinný ex offo začať konanie o náprave.“
+
 ### § 28 — Práva a povinnosti vlastníka
 
 **Znenie predpisu:**
@@ -356,6 +368,11 @@ Odsek 4 rozširuje časť režimu na **vlastníkov nehnuteľností, ktoré nie s
 
 Príklad: Vlastník meštianskeho domu, ktorý je kultúrnou pamiatkou, plánuje zmeniť prízemie z bytu na kaviareň. Ešte pred realizáciou musí zamýšľanú zmenu využitia oznámiť krajskému pamiatkovému úradu a obci; ak by išlo o stavebné zásahy, nastupuje aj režim obnovy podľa § 32.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/4/2016](https://obcan.justice.sk/content/public/item/393bc17c-566b-4a79-bbe6-12f926fc7e22) — 30. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-4-2016.md)
+  > „Podľa ust. § 28 ods. 1 písm. c/ zákona č. 49/2002 Z. z. vlastník kultúrnej pamiatky má právo na primeranú náhradu preukázateľnej ujmy, ktorá mu vznikne aplikáciou tohto zákona alebo rozhodnutím podľa tohto zákona. Uvedené prichádza do úvahy napríklad vtedy, ak vlastníkovi kultúrnej pamiatky vzniknú obmedzenia a povinnosti v súvislosti so zabezpečením kultúrnej pamiatky, teda nejedná sa o náhradu nákladov spojených so stavbou stavebníkovi pri zrušení alebo zmene stavebného povolenia.“
+
 ### § 29 — Základná ochrana pamiatkového územia
 
 **Znenie predpisu:**
@@ -379,6 +396,15 @@ Odsek 2 zavádza **zásady ochrany pamiatkového územia** ako hlavný nástroj.
 Odsek 3 určuje obsah zásad pre rezerváciu alebo zónu: požiadavky na funkčné využitie, zachovanie historického pôdorysu a parcelácie, materiálovej a objektovej skladby, výškového a priestorového usporiadania, architektonického výrazu, uličného interiéru a parteru, historickej zelene, charakteristických pohľadov, siluety a panorámy a archeologických nálezísk.
 
 Odsek 4 ustanovuje miestne príslušný krajský pamiatkový úrad za **dotknutý orgán** pri prerokúvaní územnoplánovacej dokumentácie všetkých úrovní (poznámka [28a]). Tým sa ochrana pamiatkového fondu uplatňuje už vo fáze územného plánovania, nie až pri jednotlivých stavbách.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/8/2017](https://obcan.justice.sk/content/public/item/b891dbcd-30b3-4148-b3a7-71b6e91c1157) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-8-2017.md)
+  > „Správny orgán je v zmysle zákona viazaný obsahom zásad ochrany pamiatkového územia (v danom prípade Zásady ochrany pre vybrané sektory pamiatkovej rezervácie Bratislava).“
+- *NS SR* [5Asan/8/2017](https://obcan.justice.sk/content/public/item/38027915-1b46-4fbb-ab57-53274e209054) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Asan-8-2017.md)
+  > „Je potrebné poznamenať i to, že realizácie stavieb, ich zmena, či stavebné úpravy, ktoré podľa Stavebného zákona nemusia podliehať povoľovaciemu prípadne ohlasovaciemu procesu, môžu mať z hľadiska kritérií vymedzených v Pamiatkovom zákone rovnako závažné dôsledky.“
+  >
+  > „Vlastník nehnuteľnosti, ktorá nie je kultúrnou pamiatkou a ktorá sa nachádza v pamiatkovej rezervácii, má povinnosť na základnú ochranu pamiatkového územia a zabezpečovať okrem iného zachovanie pamiatkových hodnôt v území, ich dobrý technický, prevádzkový, a estetický stav, a to svojou spoluprácou s orgánmi štátnej správy a orgánmi územnej samosprávy (§ 29 ods.1 zákona č. 49/2002 Z.z.).“
 
 ### § 30 — Všeobecné podmienky pri ochrane pamiatkového fondu
 
@@ -427,6 +453,11 @@ Odsek 3 sa týka **ohrozenia** pamiatky, nehnuteľnosti v pamiatkovom území al
 Odsek 4 umožňuje rozhodnúť o **prevzatí hnuteľnej kultúrnej pamiatky do úschovy** alebo jej premiestnení do odbornej inštitúcie, ak vlastník nezabezpečí podmienky jej zachovania. Úschova trvá len dovtedy, kým trvajú dôvody; vlastnícke právo sa nemení. Krajský úrad zabezpečuje úschovu podľa § 11 ods. 2 písm. f). Pri nehnuteľných pamiatkach je krajným riešením návrh na vyvlastnenie (§ 43a ods. 1).
 
 Príklad: Vlastník kaštieľa roky neopravuje zatekajúcu strechu. Krajský pamiatkový úrad mu v konaní o náprave uloží do šiestich mesiacov zabezpečiť strechu provizórnym zakrytím a predložiť dokumentáciu jej opravy.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/8/2017](https://obcan.justice.sk/content/public/item/b891dbcd-30b3-4148-b3a7-71b6e91c1157) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-8-2017.md)
+  > „Ak teda žalobca na strešnej terase bytového domu, nachádzajúceho sa v pamiatkovom území, umiestnil drevenú konštrukciu v tvare záhradného domčeka, v dôsledku čoho došlo k zmene objemového členenia, výškového usporiadania a architektonického vzhľadu tohto bytového domu, a to bez predchádzajúceho rozhodnutia príslušného krajského pamiatkového úradu (§ 32 ods. 5 a 7 zákona č. 49/2002 Z. z.), bol namieste postup podľa § 31 ods. 1 zákona č. 49/2002 Z. z.“
 
 #### PIATA ČASŤ — OBNOVA A REŠTAUROVANIE KULTÚRNEJ PAMIATKY A ÚPRAVA NEHNUTEĽNOSTI
 
@@ -493,6 +524,11 @@ Paragraf 32 je procesným jadrom zákona. Upravuje **obnovu kultúrnej pamiatky*
 Rozhodnutia podľa ods. 2 a 5 a záväzné stanoviská podľa ods. 10 až 12 strácajú platnosť po troch rokoch, ak sa nepoužili (§ 44a). Obnova bez rozhodnutia je deliktom podľa § 42 ods. 1 písm. p), úprava nehnuteľnosti bez rozhodnutia alebo stanoviska podľa písm. h).
 
 Príklad: Vlastník rodinného domu v pamiatkovej zóne (dom nie je pamiatkou) chce pristavať podkrovie. Požiada krajský pamiatkový úrad o rozhodnutie o zámere úpravy nehnuteľnosti; ten určí maximálnu výšku hrebeňa a sklon strechy. Autorizovaný architekt projekt priebežne prerokúva s úradom, ktorý k nemu vydá záväzné stanovisko; v stavebnom konaní potom krajský úrad vystupuje ako dotknutý orgán.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Asan/8/2017](https://obcan.justice.sk/content/public/item/38027915-1b46-4fbb-ab57-53274e209054) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Asan-8-2017.md)
+  > „Ak teda sťažovateľ na strešnej terase bytového domu, nachádzajúceho sa v pamiatkovom území, umiestnil drevenú konštrukciu v tvare záhradného domčeka, v dôsledku čoho došlo k zmene objemového členenia, výškového usporiadania a architektonického vzhľadu tohto bytového domu, a to bez predchádzajúceho rozhodnutia príslušného krajského pamiatkového úradu (§ 32 ods. 5 a 7 zákona č. 49/2002 Z.z.), bol namieste postup podľa § 42 ods. 2 pamiatkového zákona, spočívajúci v uložení pokuty, ktorej výšku správne orgány s prihliadnutím na § 12 ods. 1 zákona o priestupkoch náležite zdôvodnili.“
 
 ### § 33 — Reštaurovanie kultúrnej pamiatky
 
