@@ -24,6 +24,10 @@ Odsek 2 dopĺňa inštitucionálnu a sankčnú stránku: zákon upravuje organiz
   > „Podľa názoru kasačného súdu ochranu pamiatkového fondu v zmysle ust. § 126 stavebného zákona je potrebné považovať za verejný záujem. V tomto smere sa v plnom rozsahu stotožnil s právnou argumentáciou žalovaného, ako aj prvostupňového správneho orgánu, že za verejný záujem okrem iného je potrebné vždy považovať záujem, ktorý je upravený a chránený osobitnými predpismi, pričom zákonodarca subsumoval ochranu pamiatkového fondu pod pojem verejného záujmu v ust. § 1 ods. 2 zákona č. 49/2002 Z.z., v zmysle ktorého tento zákon ďalej upravuje organizáciu a pôsobnosť orgánov štátnej správy a orgánov územnej samosprávy, ako aj práva a povinnosti vlastníkov a iných právnických osôb a fyzických osôb na úseku ochrany pamiatkového fondu, ktorý je významnou súčasťou kultúrneho dedičstva a ktorého zachovanie je verejným záujmom.“
   *Poznámka:* Odkaz na § 126 sa týka zákona č. 50/1976 Zb. (stavebný zákon), ktorý bol od 1. 4. 2025 nahradený zákonom č. 25/2025 Z. z.
 
+**Ako sa verejný záujem prejavil v konkrétnom konaní?** Pri stavbe v pamiatkovej rezervácii mesta Bardejov Najvyšší súd spojil ochranu pamiatkového fondu podľa § 1 ods. 2 s posúdením záväzných stanovísk pamiatkových orgánov. Podľa súdu sa bez zosúladenia záväzných stanovísk nedalo vydať stavebné povolenie ani dodatočné stavebné povolenie. Išlo o posúdenie podľa vtedajšieho stavebného zákona. Najvyšší súd zrušil rozsudok krajského súdu a vec mu vrátil na ďalšie konanie.
+
+*NS SR, rozsudok [6Sžk/33/2018](https://www.nsud.sk/data/att/df6/523896.cd7f41.pdf) z 11. 6. 2019, ECLI:SK:NSSR:2019:1016201946.1, výrok a body 76 až 80.*
+
 ### § 2 — Základné pojmy
 
 **Znenie predpisu:**
